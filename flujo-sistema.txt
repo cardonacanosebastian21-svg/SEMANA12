@@ -1,0 +1,9 @@
+Un ciudadano crea una causa detallando el problema y la necesidad.
+
+La causa se guarda de forma segura en la base de datos centralizada.
+
+Otros ciudadanos visualizan la causa y registran su apoyo de forma sencilla.
+
+El sistema contabiliza en tiempo real los apoyos recibidos para la causa.
+
+Al alcanzar un objetivo, el sistema genera automáticamente un documento PDF formal con la petición para las autoridades.

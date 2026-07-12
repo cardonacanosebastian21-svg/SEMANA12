@@ -1,0 +1,3 @@
+Causa: Almacena el identificador único, el título del problema, la descripción detallada y la fecha de creación. Sirve para definir qué queremos cambiar.
+
+Apoyo: Almacena el identificador del apoyo, la relación con la causa específica y el nombre de quien apoya. Sirve para llevar el control estadístico de cuántas personas respaldan la iniciativa.

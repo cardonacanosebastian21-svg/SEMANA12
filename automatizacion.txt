@@ -1,0 +1,5 @@
+Evento: Nueva firma (apoyo) registrada en una causa.
+
+Mensaje: "¡Nueva adhesión! La causa '[Título de la causa]' ha recibido un nuevo apoyo. Total actual: [Número de apoyos]."
+
+Información que NO debe enviarse: Cédulas, números de teléfono, direcciones exactas, comentarios sensibles o correos electrónicos personales.
